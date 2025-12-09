@@ -2,6 +2,9 @@
 const nextConfig = {
   /* config options here */
   reactStrictMode: true,
+  images: {
+    domains: ["cdn.shopify.com"], // add any external domains you need
+  },
 };
 
 export default nextConfig;
